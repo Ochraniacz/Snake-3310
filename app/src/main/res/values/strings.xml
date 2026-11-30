@@ -1,1 +1,4 @@
-Snake 3310
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Snake 3310</string>
+</resources>
